@@ -1,17 +1,21 @@
-const calculator = require('./calculator');
+const calc = require("./calculator");
 
-test('adds 1 + 2 to equal 3', () => {
-  expect(calculator.add(1, 2)).toBe(3);
+describe("calculator.divide", () => {
+  test("divide 10 / 2 = 5", () => {
+    expect(calc.divide(10, 2)).toBe(5);
+  });
+
+  test("lanza error al dividir entre 0", () => {
+    expect(() => calc.divide(5, 0)).toThrow("Cannot divide by zero");
+  });
 });
 
-test('adds -4 + 8 to equal 4', () => {
-  expect(calculator.add(-4, 8)).toBe(4);
-});
+describe("calculator.multiply", () => {
+  test("6 * 7 = 42", () => {
+    expect(calc.multiply(6, 7)).toBe(42);
+  });
 
-test('subtract 5 - 4 to equal 1', () => {
-  expect(calculator.subtract(5, 4)).toBe(1);
-});
-
-test('subtract -5 - -10 to equal 5', () => {
-  expect(calculator.subtract(-5, -10)).toBe(5);
+  test("cualquier número * 0 = 0", () => {
+    expect(calc.multiply(123, 0)).toBe(0);
+  });
 });

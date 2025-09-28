@@ -1,11 +1,23 @@
 {
   "name": "ad-20-1-assessment-individual",
   "version": "1.0.0",
-  "description": "",
+  "description": "AD-20-1 Assessment-Individual",
   "main": "index.js",
   "scripts": {
     "test": "jest"
   },
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zerek247/AD-20-1.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/Zerek247/AD-20-1/issues"
+  },
+  "homepage": "https://github.com/Zerek247/AD-20-1#readme",
+  "devDependencies": {
+    "jest": "^30.1.3"
+  }
 }
